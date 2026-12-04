@@ -1,2 +1,5 @@
 .venv312/
+/data
+/generated_images_spectral_norm
+/generated_images_scion
 *.pyc
